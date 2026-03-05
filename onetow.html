@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        
+        
+
+        
+        nav {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            background-color: aqua;
+            gap: 25px;
+            padding: 15px 40px;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            font-size: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+      
+        section {
+          
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-size: 25px;
+            padding: 80px 20px;
+          
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: chartreuse;
+            height: 50vh;
+            width: 30vw;
+            margin-bottom: 50px;
+            font-size: 20px;
+        }
+
+        
+        #home,
+        #feedback,
+        #contact {
+            background: url("https://img.freepik.com/free-vector/simple-white-business-background-with-green-border_53876-118993.jpg?semt=ais_hybrid&w=740&q=80") no-repeat center/cover;
+        }
+
+        #profile {
+            background: url("https://cbeditz.com/public/cbeditz/preview/simple-white-powerpoint-background-116109709563s9ohloliq.jpg") no-repeat center/cover;
+        }
+
+        #courses {
+            background-color: rgb(122, 146, 191);
+        }
+
+        #gradetable {
+            background-color: rgb(103, 180, 180);
+        }
+
+
+        h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid black;
+            padding-bottom: 5px;
+        }
+
+        p {
+            max-width: 700px;
+            line-height: 1.6;
+        }
+
+        img {
+            width: 250px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+       
+        input,
+        textarea {
+            width: 280px;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        button {
+
+            background-color: rgb(46, 46, 238);
+            background-color: rgb(217, 137, 137);
+            cursor: pointer;
+            border-radius: 10px;
+            padding: 8px 20px;
+
+        }
+
+        table {
+          
+            margin-top: 20px;
+            background-color: white;
+            width: 400px;
+            height: 200px;
+        }
+   
+            
+     
+    </style>
+</head>
+
+<body>
+    <div id="containar">
+
+        <!-- NAVBAR -->
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#profile">Profile</a>
+            <a href="#courses">Courses</a>
+            <a href="#feedback">Feedback</a>
+            <a href="#gradetable">Grade Table</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- HOME -->
+        <section id="home">
+            <h3 style="margin-right: 300px;">Home</h3>
+                           
+                <p><b>Hello, I am Rajnandini Bai.<br>
+                    I am interested in web development and have a good <br>
+                    understanding of HTML and CSS I enjoy creating clean,<br>
+                    responsive, and user-friendly web interfaces.My goal <br>
+                    is to grow as a professional web developer and create <br>
+                    impactful digital experiences.</b></p>
+            </p>
+        </section>
+
+        <!-- PROFILE -->
+        <section id="profile">
+            <img src="image (1).png" alt="Profile Photo" height="800px" width="500px">
+            <h3>My Profile</h3>
+            <p>
+                <b>I’m Rajnandani Bai,<br> A student and aspiring Web Developer with
+                knowledge of HTML and CSS.Passionate about creating clean,
+                responsive, and user-friendly websites. My goal is to grow as
+                a professional web developer by working on real-world projects.
+                I am motivated, eager to learn, and ready to take on new challenges.</b>
+            </p>
+        </section>
+
+        <!-- COURSES -->
+        <section id="courses">
+            <h3 >My Course</h3>
+            <p>
+                <b>Programming Fundamentals</b><br><br>
+                I have completed a course in Programming Fundamentals.<br><br>
+                I gained basic knowledge of HTML, CSS, and problem-solving skills.<br>
+            </p>
+        </section>
+
+
+        <section id="feedback">
+            <h3>Feedback Form</h3>
+            <label>Name</label><br>
+            <input type="text" placeholder="Type your name"><br>
+
+            <label>Email</label><br>
+            <input type="email" placeholder="Type your email"><br>
+
+            <label>Feedback</label><br>
+            <textarea placeholder="Type your feedback"></textarea><br>
+
+            <button>Submit</button>
+        </section>
+
+
+        <section id="gradetable">
+            <h3>Grade Table</h3>
+            <table border="1" cellpadding="10">
+                <tr>
+                    <th>Subject</th>
+                    <th>Mark</th>
+                    <th>Grade</th>
+                </tr>
+                <tr>
+                    <td>Programming</td>
+                    <td>50</td>
+                    <td>A+</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <form>
+                <h3>Contact</h3>
+
+                <label>Name</label><br>
+                <input type="text" placeholder="Write your name"><br>
+
+                <label>Mobile Number</label><br>
+                <input type="number" placeholder="Write your mobile number"><br>
+
+                <label>Message</label><br>
+                <textarea placeholder="Type your message"></textarea><br>
+
+                <button>Submit</button>
+            </form>
+        </section>
+    </div>
+</body>
+
+</html>
